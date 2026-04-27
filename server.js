@@ -1,11 +1,10 @@
 const http = require('http');
 const fs = require('fs');
+// Step 2: Basic server with GET /reviews endpoint
 
 const server = http.createServer((req, res) => {
 
-    // =========================
-    // GET /reviews (ALL)
-    // =========================
+   
     if (req.url === '/reviews' && req.method === 'GET') {
 
         fs.readFile('reviews.json', 'utf-8', (err, data) => {
@@ -21,9 +20,6 @@ const server = http.createServer((req, res) => {
 
     }
 
-    // =========================
-    // GET /reviews/:id (ONE)
-    // =========================
     else if (req.url.startsWith('/reviews/') && req.method === 'GET') {
 
         const id = req.url.split('/')[2];
@@ -53,9 +49,6 @@ const server = http.createServer((req, res) => {
 
     }
 
-    // =========================
-    // POST /reviews
-    // =========================
     else if (req.url === '/reviews' && req.method === 'POST') {
 
         let body = '';
@@ -79,19 +72,19 @@ const server = http.createServer((req, res) => {
 
                 newReview.id = reviews.length + 1;
 
-                // shared fields
+        
                 newReview.category = newReview.category || "movie";
                 newReview.genre = newReview.genre || "unknown";
                 newReview.rating = newReview.rating ?? 0;
                 newReview.year = newReview.year || null;
                 newReview.review = newReview.review || "";
 
-                // movie
+            
                 if (newReview.category === "movie") {
                     newReview.duration = newReview.duration || "unknown";
                 }
 
-                // tv show
+            
                 if (newReview.category === "tv show") {
                     newReview.seasons = newReview.seasons || 1;
                     newReview.episodes = newReview.episodes || 1;
@@ -115,9 +108,6 @@ const server = http.createServer((req, res) => {
 
     }
 
-    // =========================
-    // DELETE /reviews (ALL)
-    // =========================
     else if (req.url === '/reviews' && req.method === 'DELETE') {
 
         fs.writeFile('reviews.json', '[]', (err) => {
@@ -133,9 +123,6 @@ const server = http.createServer((req, res) => {
 
     }
 
-    // =========================
-    // DELETE /reviews/:id (ONE)
-    // =========================
     else if (req.url.startsWith('/reviews/') && req.method === 'DELETE') {
 
         const id = req.url.split('/')[2];
@@ -167,9 +154,6 @@ const server = http.createServer((req, res) => {
 
     }
 
-    // =========================
-    // PUT /reviews/:id
-    // =========================
     else if (req.url.startsWith('/reviews/') && req.method === 'PUT') {
 
         const id = req.url.split('/')[2];
@@ -240,9 +224,6 @@ const server = http.createServer((req, res) => {
 
     }
 
-    // =========================
-    // 404 fallback
-    // =========================
     else {
         res.writeHead(404);
         res.end("Route not found");
