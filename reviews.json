@@ -1,0 +1,108 @@
+[
+  {
+    "id": 1,
+    "title": "Interstellar",
+    "category": "movie",
+    "genre": "sci-fi",
+    "rating": 10,
+    "year": 2014,
+    "review": "Absolutely amazing, gets better and better with every watch!",
+    "duration": "2h 49m"
+  },
+  {
+    "id": 2,
+    "title": "Supernatural",
+    "category": "tv show",
+    "genre": "fantasy, horror, comedy",
+    "rating": 9.5,
+    "year": 2005,
+    "review": "One of the greatest TV shows ever made. Hilarious and emotional, slightly questionable religious aspect... 😅",
+    "seasons": 15,
+    "episodes": 327,
+    "episodeDuration": "varies"
+  },
+  {
+    "id": 3,
+    "title": "The Dark Knight",
+    "category": "movie",
+    "genre": "action",
+    "rating": 9.8,
+    "year": 2008,
+    "review": "Iconic superhero movie with legendary performances.",
+    "duration": "2h 32m"
+  },
+  {
+    "id": 4,
+    "title": "Dead Poets Society",
+    "category": "movie",
+    "genre": "comedy, drama",
+    "rating": 10,
+    "year": 1989,
+    "review": "CARPE DIEM!!!",
+    "duration": "2h 8m"
+  },
+  {
+    "id": 5,
+    "title": "Joker",
+    "category": "movie",
+    "genre": "crime, thriller",
+    "rating": 8,
+    "year": 2019,
+    "review": "Dark and intense character study of Arthur Flecks transformation.",
+    "duration": "2h 2m"
+  },
+  {
+    "id": 6,
+    "title": "Inception",
+    "category": "movie",
+    "genre": "sci-fi, action",
+    "rating": 9.5,
+    "year": 2010,
+    "review": "Mind-bending story with amazing visuals.",
+    "duration": "2h 28m"
+  },
+  {
+    "id": 7,
+    "title": "Avatar the last airbender",
+    "category": "tv show",
+    "genre": "animation, comedy, adventure",
+    "rating": 9.5,
+    "year": 2005,
+    "review": "Basically heals your inner child.",
+    "seasons": 3,
+    "episodes": 61,
+    "episodeDuration": "varies"
+  },
+  {
+    "id": 8,
+    "title": "The sixth sense",
+    "category": "movie",
+    "genre": "horror, mystery",
+    "rating": 9.5,
+    "year": 1999,
+    "review": "Yes it's old, but with insane acting levels, a great classic.",
+    "duration": "1h 47m"
+  },
+  {
+    "id": 9,
+    "title": "The queens gambit",
+    "category": "tv show",
+    "genre": "drama",
+    "rating": 8.3,
+    "year": 2020,
+    "review": "A limited series, great watch.",
+    "seasons": 1,
+    "episodes": 7,
+    "episodeDuration": "varies"
+  },
+  {
+    "id": 10,
+    "title": "K-POP Demon Hunters",
+    "category": "movie",
+    "genre": "animation",
+    "rating": 9.5,
+    "year": 2025,
+    "review": "A fun movie to watch both as a child and as an adult, highly recommended family movie.",
+    "duration": "1h 39m"
+  }
+]
