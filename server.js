@@ -3,6 +3,7 @@ const fs = require('fs');
 // Step 2: Basic server with GET /reviews endpoint
 // Step 3: Added POST functionality and file handling with fs
 // Step 4: Added PUT and DELETE routes
+// Step 5: Added GET by ID, delete-all route, and improvements
 
 const server = http.createServer((req, res) => {
 
