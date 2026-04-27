@@ -2,6 +2,7 @@ const http = require('http');
 const fs = require('fs');
 // Step 2: Basic server with GET /reviews endpoint
 // Step 3: Added POST functionality and file handling with fs
+// Step 4: Added PUT and DELETE routes
 
 const server = http.createServer((req, res) => {
 
